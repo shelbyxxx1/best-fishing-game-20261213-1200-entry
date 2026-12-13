@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EMBER TIDE — The Day Ledger</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#102f36;overflow:hidden}body{display:flex;align-items:center;justify-content:center}canvas{width:min(100vw,160vh);height:min(100vh,62.5vw);display:block;touch-action:none}#status{position:absolute;left:-10000px}
+</style></head><body><canvas id="game" width="1280" height="800" aria-label="EMBER TIDE fishing game"></canvas><div id="status" role="status">EMBER TIDE · DAY 1 · CATCHES 0 · DAY WORTH 0 coins</div><script>window.addEventListener('error',event=>{document.body.dataset.error=event.message;});window.addEventListener('unhandledrejection',event=>{document.body.dataset.error=String(event.reason);});</script><script type="module" src="./src/main.js"></script></body></html>
